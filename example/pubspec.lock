@@ -166,14 +166,14 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "8.7.2"
+    version: "8.7.3"
   scandit_flutter_datacapture_core:
     dependency: "direct main"
     description:
       path: "../../scandit-flutter-datacapture-core"
       relative: true
     source: path
-    version: "8.7.2"
+    version: "8.7.3"
   sky_engine:
     dependency: transitive
     description: flutter
