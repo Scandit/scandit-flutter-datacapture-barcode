@@ -1,4 +1,4 @@
 
-# 8.6.4
+# 8.7.5
 
 Find the release notes for a specific version in our documentation: https://docs.scandit.com/sdks/flutter/release-notes
